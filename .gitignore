@@ -1,0 +1,15 @@
+server_con.out
+server_con.o
+server_con
+server
+
+*.out
+*.o
+a.out
+
+*dSYM/
+
+.vscode
+*.swp
+
+EOF
